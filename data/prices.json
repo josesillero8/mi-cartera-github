@@ -2,13 +2,13 @@
   "IE00B5BMR087": {
     "symbol": "SXR8.DE",
     "companyName": "iShares Core S&P 500 UCITS ETF",
-    "price": 730.98,
-    "originalPrice": 730.98,
+    "price": 731.04,
+    "originalPrice": 731.04,
     "originalCurrency": "EUR",
-    "change": 2.259999999999991,
-    "changesPercentage": 0.3101328356570412,
+    "change": 2.3199999999999363,
+    "changesPercentage": 0.31836645076297293,
     "currency": "EUR",
-    "updated": "2026-12-01T11:30:42+00:00"
+    "updated": "2026-12-01T11:45:31+00:00"
   },
   "IE00B4ND3602": {
     "symbol": "PPFB.SG",
@@ -19,73 +19,73 @@
     "change": 0.1699999999999875,
     "changesPercentage": 0.26244693168658817,
     "currency": "EUR",
-    "updated": "2026-12-01T11:30:42+00:00"
+    "updated": "2026-12-01T11:45:31+00:00"
   },
   "US90353T1007": {
     "symbol": "UBER",
     "companyName": "Uber Technologies",
-    "price": 60.27648082028747,
+    "price": 60.28199963376671,
     "originalPrice": 65.84,
     "originalCurrency": "USD",
     "change": -0.789999999999992,
     "changesPercentage": -1.1856521086597511,
     "currency": "EUR",
-    "updated": "2026-12-01T11:30:42+00:00"
+    "updated": "2026-12-01T11:45:31+00:00"
   },
   "IE00B8HGT870": {
     "symbol": "3GOL.L",
     "companyName": "WisdomTree Gold 3x Daily Leveraged",
-    "price": 76.03222557905336,
+    "price": 76.03918696209485,
     "originalPrice": 83.05,
     "originalCurrency": "USD",
     "change": 2.0549999999999926,
     "changesPercentage": 2.5371936539292457,
     "currency": "EUR",
-    "updated": "2026-12-01T11:30:42+00:00"
+    "updated": "2026-12-01T11:45:31+00:00"
   },
   "DK0062498333": {
     "symbol": "NOV.DE",
     "companyName": "Novo Nordisk A/S",
-    "price": 37.545,
-    "originalPrice": 37.545,
+    "price": 37.5,
+    "originalPrice": 37.5,
     "originalCurrency": "EUR",
-    "change": 0.20000000000000284,
-    "changesPercentage": 0.5355469272995123,
+    "change": 0.15500000000000114,
+    "changesPercentage": 0.41504886865711915,
     "currency": "EUR",
-    "updated": "2026-12-01T11:30:42+00:00"
+    "updated": "2026-12-01T11:45:31+00:00"
   },
   "IE00B4NCWG09": {
     "symbol": "ISLN.L",
     "companyName": "iShares Physical Silver ETC",
-    "price": 38.51734871372333,
-    "originalPrice": 42.0725,
+    "price": 38.600988829884635,
+    "originalPrice": 42.16,
     "originalCurrency": "USD",
-    "change": 1.2250000000000014,
-    "changesPercentage": 2.998959544647779,
+    "change": 1.3125,
+    "changesPercentage": 3.2131709406940456,
     "currency": "EUR",
-    "updated": "2026-12-01T11:30:42+00:00"
+    "updated": "2026-12-01T11:45:31+00:00"
   },
   "NL0009434992": {
     "symbol": "LYB",
     "companyName": "LyondellBasell Industries",
-    "price": 52.531355854618695,
+    "price": 52.53616553744735,
     "originalPrice": 57.38,
     "originalCurrency": "USD",
     "change": 0.30000000000000426,
     "changesPercentage": 0.5255781359495519,
     "currency": "EUR",
-    "updated": "2026-12-01T11:30:42+00:00"
+    "updated": "2026-12-01T11:45:31+00:00"
   },
   "ES0157261019": {
     "symbol": "ROVI.MC",
     "companyName": "Laboratorios Rovi",
-    "price": 63.45,
-    "originalPrice": 63.45,
+    "price": 63.5,
+    "originalPrice": 63.5,
     "originalCurrency": "EUR",
-    "change": 0.3500000000000014,
-    "changesPercentage": 0.5546751188589563,
+    "change": 0.3999999999999986,
+    "changesPercentage": 0.6339144215530881,
     "currency": "EUR",
-    "updated": "2026-12-01T11:30:42+00:00"
+    "updated": "2026-12-01T11:45:31+00:00"
   },
   "KYG017191142": {
     "symbol": "2RR.F",
@@ -96,17 +96,17 @@
     "change": -0.08000000000000007,
     "changesPercentage": -0.7789678675754632,
     "currency": "EUR",
-    "updated": "2026-12-01T11:30:42+00:00"
+    "updated": "2026-12-01T11:45:31+00:00"
   },
   "US5951121038": {
     "symbol": "MU",
     "companyName": "Micron Technology",
-    "price": 632.1157191247826,
+    "price": 632.1735945797474,
     "originalPrice": 690.46,
     "originalCurrency": "USD",
     "change": 43.50999999999999,
     "changesPercentage": 6.725403817914829,
     "currency": "EUR",
-    "updated": "2026-12-01T11:30:42+00:00"
+    "updated": "2026-12-01T11:45:31+00:00"
   }
 }
