@@ -2,13 +2,13 @@
   "IE00B5BMR087": {
     "symbol": "SXR8.DE",
     "companyName": "iShares Core S&P 500 UCITS ETF",
-    "price": 723.04,
-    "originalPrice": 723.04,
+    "price": 722.8,
+    "originalPrice": 722.8,
     "originalCurrency": "EUR",
-    "change": 5.059999999999945,
-    "changesPercentage": 0.7047550071032543,
+    "change": 4.819999999999936,
+    "changesPercentage": 0.6713278921418335,
     "currency": "EUR",
-    "updated": "2026-12-08T13:00:58+00:00"
+    "updated": "2026-12-08T13:15:29+00:00"
   },
   "IE00B4ND3602": {
     "symbol": "PPFB.SG",
@@ -19,7 +19,7 @@
     "change": 0.09000000000000341,
     "changesPercentage": 0.13367991088006448,
     "currency": "EUR",
-    "updated": "2026-12-08T13:00:58+00:00"
+    "updated": "2026-12-08T13:15:29+00:00"
   },
   "US90353T1007": {
     "symbol": "UBER",
@@ -30,7 +30,7 @@
     "change": -0.7000000000000028,
     "changesPercentage": -1.0842627013630775,
     "currency": "EUR",
-    "updated": "2026-12-08T13:00:58+00:00"
+    "updated": "2026-12-08T13:15:29+00:00"
   },
   "IE00B8HGT870": {
     "symbol": "3GOL.L",
@@ -41,29 +41,29 @@
     "change": 1.5400000000000063,
     "changesPercentage": 1.7164511814534176,
     "currency": "EUR",
-    "updated": "2026-12-08T13:00:58+00:00"
+    "updated": "2026-12-08T13:15:29+00:00"
   },
   "DK0062498333": {
     "symbol": "NOV.DE",
     "companyName": "Novo Nordisk A/S",
-    "price": 37.765,
-    "originalPrice": 37.765,
+    "price": 37.755,
+    "originalPrice": 37.755,
     "originalCurrency": "EUR",
-    "change": 0.06499999999999773,
-    "changesPercentage": 0.17241379310344224,
+    "change": 0.054999999999999716,
+    "changesPercentage": 0.14588859416445546,
     "currency": "EUR",
-    "updated": "2026-12-08T13:00:58+00:00"
+    "updated": "2026-12-08T13:15:29+00:00"
   },
   "IE00B4NCWG09": {
     "symbol": "ISLN.L",
     "companyName": "iShares Physical Silver ETC",
-    "price": 39.763089970501476,
-    "originalPrice": 43.135,
+    "price": 39.81379056047198,
+    "originalPrice": 43.19,
     "originalCurrency": "USD",
-    "change": 0.43625000000000114,
-    "changesPercentage": 1.0216926725021251,
+    "change": 0.49125000000000085,
+    "changesPercentage": 1.1505020638777503,
     "currency": "EUR",
-    "updated": "2026-12-08T13:00:58+00:00"
+    "updated": "2026-12-08T13:15:29+00:00"
   },
   "NL0009434992": {
     "symbol": "LYB",
@@ -74,7 +74,7 @@
     "change": -2.0,
     "changesPercentage": -3.611412062116287,
     "currency": "EUR",
-    "updated": "2026-12-08T13:00:58+00:00"
+    "updated": "2026-12-08T13:15:29+00:00"
   },
   "ES0157261019": {
     "symbol": "ROVI.MC",
@@ -85,7 +85,7 @@
     "change": 0.0,
     "changesPercentage": 0.0,
     "currency": "EUR",
-    "updated": "2026-12-08T13:00:58+00:00"
+    "updated": "2026-12-08T13:15:29+00:00"
   },
   "KYG017191142": {
     "symbol": "2RR.F",
@@ -96,7 +96,7 @@
     "change": 0.21499999999999986,
     "changesPercentage": 2.1706208985360917,
     "currency": "EUR",
-    "updated": "2026-12-08T13:00:58+00:00"
+    "updated": "2026-12-08T13:15:29+00:00"
   },
   "US5951121038": {
     "symbol": "MU",
@@ -107,6 +107,6 @@
     "change": -48.960000000000036,
     "changesPercentage": -6.733784452880018,
     "currency": "EUR",
-    "updated": "2026-12-08T13:00:58+00:00"
+    "updated": "2026-12-08T13:15:29+00:00"
   }
 }
