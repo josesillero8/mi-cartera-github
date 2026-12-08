@@ -2,13 +2,13 @@
   "IE00B5BMR087": {
     "symbol": "SXR8.DE",
     "companyName": "iShares Core S&P 500 UCITS ETF",
-    "price": 721.42,
-    "originalPrice": 721.42,
+    "price": 720.84,
+    "originalPrice": 720.84,
     "originalCurrency": "EUR",
-    "change": 3.439999999999941,
-    "changesPercentage": 0.47912198111367177,
+    "change": 2.8600000000000136,
+    "changesPercentage": 0.39833978662358477,
     "currency": "EUR",
-    "updated": "2026-12-08T14:00:54+00:00"
+    "updated": "2026-12-08T14:15:30+00:00"
   },
   "IE00B4ND3602": {
     "symbol": "PPFB.SG",
@@ -19,62 +19,62 @@
     "change": -0.07000000000000739,
     "changesPercentage": -0.10397326401783497,
     "currency": "EUR",
-    "updated": "2026-12-08T14:00:54+00:00"
+    "updated": "2026-12-08T14:15:30+00:00"
   },
   "US90353T1007": {
     "symbol": "UBER",
     "companyName": "Uber Technologies",
-    "price": 58.8408734912006,
+    "price": 58.80836172759922,
     "originalPrice": 63.86,
     "originalCurrency": "USD",
     "change": -0.7000000000000028,
     "changesPercentage": -1.0842627013630775,
     "currency": "EUR",
-    "updated": "2026-12-08T14:00:54+00:00"
+    "updated": "2026-12-08T14:15:30+00:00"
   },
   "IE00B8HGT870": {
     "symbol": "3GOL.L",
     "companyName": "WisdomTree Gold 3x Daily Leveraged",
-    "price": 84.08734912005899,
-    "originalPrice": 91.26,
+    "price": 82.88976885532738,
+    "originalPrice": 90.01,
     "originalCurrency": "USD",
-    "change": 1.5400000000000063,
-    "changesPercentage": 1.7164511814534176,
+    "change": 0.29000000000000625,
+    "changesPercentage": 0.32322781988409083,
     "currency": "EUR",
-    "updated": "2026-12-08T14:00:54+00:00"
+    "updated": "2026-12-08T14:15:30+00:00"
   },
   "DK0062498333": {
     "symbol": "NOV.DE",
     "companyName": "Novo Nordisk A/S",
-    "price": 37.665,
-    "originalPrice": 37.665,
+    "price": 37.685,
+    "originalPrice": 37.685,
     "originalCurrency": "EUR",
-    "change": -0.035000000000003695,
-    "changesPercentage": -0.09283819628648193,
+    "change": -0.015000000000000568,
+    "changesPercentage": -0.03978779840848957,
     "currency": "EUR",
-    "updated": "2026-12-08T14:00:54+00:00"
+    "updated": "2026-12-08T14:15:30+00:00"
   },
   "IE00B4NCWG09": {
     "symbol": "ISLN.L",
     "companyName": "iShares Physical Silver ETC",
-    "price": 39.52824103934396,
-    "originalPrice": 42.9,
+    "price": 39.598489732019516,
+    "originalPrice": 43.0,
     "originalCurrency": "USD",
-    "change": 0.2012500000000017,
-    "changesPercentage": 0.47132527298808913,
+    "change": 0.3012500000000031,
+    "changesPercentage": 0.7055241663983212,
     "currency": "EUR",
-    "updated": "2026-12-08T14:00:54+00:00"
+    "updated": "2026-12-08T14:15:30+00:00"
   },
   "NL0009434992": {
     "symbol": "LYB",
     "companyName": "LyondellBasell Industries",
-    "price": 49.18455726527228,
+    "price": 49.157380974307024,
     "originalPrice": 53.38,
     "originalCurrency": "USD",
     "change": -2.0,
     "changesPercentage": -3.611412062116287,
     "currency": "EUR",
-    "updated": "2026-12-08T14:00:54+00:00"
+    "updated": "2026-12-08T14:15:30+00:00"
   },
   "ES0157261019": {
     "symbol": "ROVI.MC",
@@ -85,7 +85,7 @@
     "change": -0.09999999999999432,
     "changesPercentage": -0.15209125475284307,
     "currency": "EUR",
-    "updated": "2026-12-08T14:00:54+00:00"
+    "updated": "2026-12-08T14:15:30+00:00"
   },
   "KYG017191142": {
     "symbol": "2RR.F",
@@ -96,17 +96,17 @@
     "change": 0.21499999999999986,
     "changesPercentage": 2.1706208985360917,
     "currency": "EUR",
-    "updated": "2026-12-08T14:00:54+00:00"
+    "updated": "2026-12-08T14:15:30+00:00"
   },
   "US5951121038": {
     "symbol": "MU",
     "companyName": "Micron Technology",
-    "price": 624.822629687644,
+    "price": 624.4773920250483,
     "originalPrice": 678.12,
     "originalCurrency": "USD",
     "change": -48.960000000000036,
     "changesPercentage": -6.733784452880018,
     "currency": "EUR",
-    "updated": "2026-12-08T14:00:54+00:00"
+    "updated": "2026-12-08T14:15:30+00:00"
   }
 }
