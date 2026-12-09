@@ -8,40 +8,40 @@
     "change": 4.3799999999999955,
     "changesPercentage": 0.6109809173083355,
     "currency": "EUR",
-    "updated": "2026-12-09T19:01:07+00:00"
+    "updated": "2026-12-09T19:15:40+00:00"
   },
   "IE00B4ND3602": {
     "symbol": "PPFB.SG",
     "companyName": "iShares Physical Gold ETC",
-    "price": 67.28,
-    "originalPrice": 67.28,
+    "price": 67.515,
+    "originalPrice": 67.515,
     "originalCurrency": "EUR",
-    "change": 0.2150000000000034,
-    "changesPercentage": 0.32058450756729057,
+    "change": 0.45000000000000284,
+    "changesPercentage": 0.6709908297919971,
     "currency": "EUR",
-    "updated": "2026-12-09T19:01:07+00:00"
+    "updated": "2026-12-09T19:15:40+00:00"
   },
   "US90353T1007": {
     "symbol": "UBER",
     "companyName": "Uber Technologies",
-    "price": 56.62245555862577,
-    "originalPrice": 61.475,
+    "price": 56.378258458125345,
+    "originalPrice": 60.99,
     "originalCurrency": "USD",
-    "change": -0.9050000000000011,
-    "changesPercentage": -1.4507855081756993,
+    "change": -1.3900000000000006,
+    "changesPercentage": -2.228278294325105,
     "currency": "EUR",
-    "updated": "2026-12-09T19:01:07+00:00"
+    "updated": "2026-12-09T19:15:40+00:00"
   },
   "IE00B8HGT870": {
     "symbol": "3GOL.L",
     "companyName": "WisdomTree Gold 3x Daily Leveraged",
-    "price": 84.20373952288845,
+    "price": 84.50730264374191,
     "originalPrice": 91.42,
     "originalCurrency": "USD",
     "change": 0.25499999999999545,
     "changesPercentage": 0.2797126090056441,
     "currency": "EUR",
-    "updated": "2026-12-09T19:01:07+00:00"
+    "updated": "2026-12-09T19:15:40+00:00"
   },
   "DK0062498333": {
     "symbol": "NOV.DE",
@@ -52,29 +52,29 @@
     "change": 0.4899999999999949,
     "changesPercentage": 1.302152537868708,
     "currency": "EUR",
-    "updated": "2026-12-09T19:01:07+00:00"
+    "updated": "2026-12-09T19:15:40+00:00"
   },
   "IE00B4NCWG09": {
     "symbol": "ISLN.L",
     "companyName": "iShares Physical Silver ETC",
-    "price": 40.15105461913972,
+    "price": 40.295803290811605,
     "originalPrice": 43.592,
     "originalCurrency": "USD",
     "change": 0.7169999999999987,
     "changesPercentage": 1.6723032069970816,
     "currency": "EUR",
-    "updated": "2026-12-09T19:01:07+00:00"
+    "updated": "2026-12-09T19:15:40+00:00"
   },
   "NL0009434992": {
     "symbol": "LYB",
     "companyName": "LyondellBasell Industries",
-    "price": 48.973012802800035,
-    "originalPrice": 53.17,
+    "price": 48.92771307080791,
+    "originalPrice": 52.93,
     "originalCurrency": "USD",
-    "change": 0.13000000000000256,
-    "changesPercentage": 0.2450980392156911,
+    "change": -0.10999999999999943,
+    "changesPercentage": -0.20739064856711809,
     "currency": "EUR",
-    "updated": "2026-12-09T19:01:07+00:00"
+    "updated": "2026-12-09T19:15:40+00:00"
   },
   "ES0157261019": {
     "symbol": "ROVI.MC",
@@ -85,7 +85,7 @@
     "change": -0.7000000000000028,
     "changesPercentage": -1.0703363914373132,
     "currency": "EUR",
-    "updated": "2026-12-09T19:01:07+00:00"
+    "updated": "2026-12-09T19:15:40+00:00"
   },
   "KYG017191142": {
     "symbol": "2RR.F",
@@ -96,17 +96,17 @@
     "change": 0.11000000000000121,
     "changesPercentage": 1.097804391217577,
     "currency": "EUR",
-    "updated": "2026-12-09T19:01:07+00:00"
+    "updated": "2026-12-09T19:15:40+00:00"
   },
   "US5951121038": {
     "symbol": "MU",
     "companyName": "Micron Technology",
-    "price": 673.0035921525282,
-    "originalPrice": 730.68,
+    "price": 674.7823072656684,
+    "originalPrice": 729.9795,
     "originalCurrency": "USD",
-    "change": 65.6253999999999,
-    "changesPercentage": 9.867671015282038,
+    "change": 64.92489999999998,
+    "changesPercentage": 9.76234131753994,
     "currency": "EUR",
-    "updated": "2026-12-09T19:01:07+00:00"
+    "updated": "2026-12-09T19:15:40+00:00"
   }
 }
