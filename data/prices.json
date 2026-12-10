@@ -5,10 +5,10 @@
     "price": 721.26,
     "originalPrice": 721.26,
     "originalCurrency": "EUR",
-    "change": 4.3799999999999955,
-    "changesPercentage": 0.6109809173083355,
+    "change": 0.0,
+    "changesPercentage": 0.0,
     "currency": "EUR",
-    "updated": "2026-12-10T08:00:55+00:00"
+    "updated": "2026-12-10T08:15:28+00:00"
   },
   "IE00B4ND3602": {
     "symbol": "PPFB.SG",
@@ -19,29 +19,29 @@
     "change": -1.125,
     "changesPercentage": -1.6476274165202107,
     "currency": "EUR",
-    "updated": "2026-12-10T08:00:55+00:00"
+    "updated": "2026-12-10T08:15:28+00:00"
   },
   "US90353T1007": {
     "symbol": "UBER",
     "companyName": "Uber Technologies",
-    "price": 56.652557968347445,
+    "price": 56.704733836802355,
     "originalPrice": 61.57,
     "originalCurrency": "USD",
     "change": -0.8100000000000023,
     "changesPercentage": -1.2984931067649923,
     "currency": "EUR",
-    "updated": "2026-12-10T08:00:55+00:00"
+    "updated": "2026-12-10T08:15:28+00:00"
   },
   "IE00B8HGT870": {
     "symbol": "3GOL.L",
     "companyName": "WisdomTree Gold 3x Daily Leveraged",
-    "price": 84.11851306588149,
-    "originalPrice": 91.42,
+    "price": 83.0355498250138,
+    "originalPrice": 90.16,
     "originalCurrency": "USD",
-    "change": 0.25499999999999545,
-    "changesPercentage": 0.2797126090056441,
+    "change": -1.2600000000000051,
+    "changesPercentage": -1.378254211332318,
     "currency": "EUR",
-    "updated": "2026-12-10T08:00:55+00:00"
+    "updated": "2026-12-10T08:15:28+00:00"
   },
   "DK0062498333": {
     "symbol": "NOV.DE",
@@ -49,43 +49,43 @@
     "price": 38.12,
     "originalPrice": 38.12,
     "originalCurrency": "EUR",
-    "change": 0.4899999999999949,
-    "changesPercentage": 1.302152537868708,
+    "change": 0.0,
+    "changesPercentage": 0.0,
     "currency": "EUR",
-    "updated": "2026-12-10T08:00:55+00:00"
+    "updated": "2026-12-10T08:15:28+00:00"
   },
   "IE00B4NCWG09": {
     "symbol": "ISLN.L",
     "companyName": "iShares Physical Silver ETC",
-    "price": 40.11041589988958,
-    "originalPrice": 43.592,
+    "price": 39.58601952477436,
+    "originalPrice": 42.9825,
     "originalCurrency": "USD",
-    "change": 0.7169999999999987,
-    "changesPercentage": 1.6723032069970816,
+    "change": -0.6099999999999994,
+    "changesPercentage": -1.3993232780868254,
     "currency": "EUR",
-    "updated": "2026-12-10T08:00:55+00:00"
+    "updated": "2026-12-10T08:15:28+00:00"
   },
   "NL0009434992": {
     "symbol": "LYB",
     "companyName": "LyondellBasell Industries",
-    "price": 48.767022451232975,
+    "price": 48.81193589979738,
     "originalPrice": 53.0,
     "originalCurrency": "USD",
     "change": -0.03999999999999915,
     "changesPercentage": -0.07541478129713264,
     "currency": "EUR",
-    "updated": "2026-12-10T08:00:55+00:00"
+    "updated": "2026-12-10T08:15:28+00:00"
   },
   "ES0157261019": {
     "symbol": "ROVI.MC",
     "companyName": "Laboratorios Rovi",
-    "price": 64.7,
-    "originalPrice": 64.7,
+    "price": 63.85,
+    "originalPrice": 63.85,
     "originalCurrency": "EUR",
-    "change": -0.7000000000000028,
-    "changesPercentage": -1.0703363914373132,
+    "change": -0.8500000000000014,
+    "changesPercentage": -1.313755795981455,
     "currency": "EUR",
-    "updated": "2026-12-10T08:00:55+00:00"
+    "updated": "2026-12-10T08:15:28+00:00"
   },
   "KYG017191142": {
     "symbol": "2RR.F",
@@ -96,17 +96,17 @@
     "change": -0.02000000000000135,
     "changesPercentage": -0.19743336623890767,
     "currency": "EUR",
-    "updated": "2026-12-10T08:00:55+00:00"
+    "updated": "2026-12-10T08:15:28+00:00"
   },
   "US5951121038": {
     "symbol": "MU",
     "companyName": "Micron Technology",
-    "price": 680.0515274199485,
+    "price": 680.6778412230614,
     "originalPrice": 739.08,
     "originalCurrency": "USD",
     "change": 74.02500000000009,
     "changesPercentage": 11.130658366601272,
     "currency": "EUR",
-    "updated": "2026-12-10T08:00:55+00:00"
+    "updated": "2026-12-10T08:15:28+00:00"
   }
 }
