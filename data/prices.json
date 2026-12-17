@@ -2,24 +2,24 @@
   "IE00B5BMR087": {
     "symbol": "SXR8.DE",
     "companyName": "iShares Core S&P 500 UCITS ETF",
-    "price": 712.54,
-    "originalPrice": 712.54,
+    "price": 712.0,
+    "originalPrice": 712.0,
     "originalCurrency": "EUR",
-    "change": 13.419999999999959,
-    "changesPercentage": 1.919556013273824,
+    "change": 12.879999999999995,
+    "changesPercentage": 1.842316054468474,
     "currency": "EUR",
-    "updated": "2026-12-17T11:45:33+00:00"
+    "updated": "2026-12-17T12:00:33+00:00"
   },
   "IE00B4ND3602": {
     "symbol": "PPFB.SG",
     "companyName": "iShares Physical Gold ETC",
-    "price": 66.555,
-    "originalPrice": 66.555,
+    "price": 66.615,
+    "originalPrice": 66.615,
     "originalCurrency": "EUR",
-    "change": 0.24500000000000455,
-    "changesPercentage": 0.36947670034686253,
+    "change": 0.3049999999999926,
+    "changesPercentage": 0.4599607902277071,
     "currency": "EUR",
-    "updated": "2026-12-17T11:45:33+00:00"
+    "updated": "2026-12-17T12:00:33+00:00"
   },
   "US90353T1007": {
     "symbol": "UBER",
@@ -30,40 +30,40 @@
     "change": 0.6899999999999977,
     "changesPercentage": 1.197708731123065,
     "currency": "EUR",
-    "updated": "2026-12-17T11:45:33+00:00"
+    "updated": "2026-12-17T12:00:33+00:00"
   },
   "IE00B8HGT870": {
     "symbol": "3GOL.L",
     "companyName": "WisdomTree Gold 3x Daily Leveraged",
-    "price": 77.55254553946753,
-    "originalPrice": 83.02,
+    "price": 77.71134983652499,
+    "originalPrice": 83.19,
     "originalCurrency": "USD",
-    "change": 3.819999999999993,
-    "changesPercentage": 4.823232323232315,
+    "change": 3.989999999999995,
+    "changesPercentage": 5.037878787878782,
     "currency": "EUR",
-    "updated": "2026-12-17T11:45:33+00:00"
+    "updated": "2026-12-17T12:00:33+00:00"
   },
   "DK0062498333": {
     "symbol": "NOV.DE",
     "companyName": "Novo Nordisk A/S",
-    "price": 37.08,
-    "originalPrice": 37.08,
+    "price": 37.07,
+    "originalPrice": 37.07,
     "originalCurrency": "EUR",
-    "change": 0.0,
-    "changesPercentage": 0.0,
+    "change": -0.00999999999999801,
+    "changesPercentage": -0.026968716289099276,
     "currency": "EUR",
-    "updated": "2026-12-17T11:45:33+00:00"
+    "updated": "2026-12-17T12:00:33+00:00"
   },
   "IE00B4NCWG09": {
     "symbol": "ISLN.L",
     "companyName": "iShares Physical Silver ETC",
-    "price": 38.33722559551611,
-    "originalPrice": 41.04,
+    "price": 38.34189631013545,
+    "originalPrice": 41.045,
     "originalCurrency": "USD",
-    "change": 1.644999999999996,
-    "changesPercentage": 4.175656809239741,
+    "change": 1.6499999999999986,
+    "changesPercentage": 4.188348775225278,
     "currency": "EUR",
-    "updated": "2026-12-17T11:45:33+00:00"
+    "updated": "2026-12-17T12:00:33+00:00"
   },
   "NL0009434992": {
     "symbol": "LYB",
@@ -74,29 +74,29 @@
     "change": -1.5399999999999991,
     "changesPercentage": -3.317535545023695,
     "currency": "EUR",
-    "updated": "2026-12-17T11:45:33+00:00"
+    "updated": "2026-12-17T12:00:33+00:00"
   },
   "ES0157261019": {
     "symbol": "ROVI.MC",
     "companyName": "Laboratorios Rovi",
-    "price": 65.3,
-    "originalPrice": 65.3,
+    "price": 65.4,
+    "originalPrice": 65.4,
     "originalCurrency": "EUR",
-    "change": 0.75,
-    "changesPercentage": 1.1618900077459333,
+    "change": 0.8500000000000085,
+    "changesPercentage": 1.3168086754454045,
     "currency": "EUR",
-    "updated": "2026-12-17T11:45:33+00:00"
+    "updated": "2026-12-17T12:00:33+00:00"
   },
   "KYG017191142": {
     "symbol": "2RR.F",
     "companyName": "Alibaba Group Holding",
-    "price": 9.825,
-    "originalPrice": 9.825,
+    "price": 9.835,
+    "originalPrice": 9.835,
     "originalCurrency": "EUR",
-    "change": 0.11999999999999922,
-    "changesPercentage": 1.2364760432766535,
+    "change": 0.13000000000000078,
+    "changesPercentage": 1.3395157135497247,
     "currency": "EUR",
-    "updated": "2026-12-17T11:45:33+00:00"
+    "updated": "2026-12-17T12:00:33+00:00"
   },
   "US5951121038": {
     "symbol": "MU",
@@ -107,6 +107,6 @@
     "change": 58.52999999999997,
     "changesPercentage": 7.874767914323383,
     "currency": "EUR",
-    "updated": "2026-12-17T11:45:33+00:00"
+    "updated": "2026-12-17T12:00:33+00:00"
   }
 }
