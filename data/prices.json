@@ -8,7 +8,7 @@
     "change": 2.759999999999991,
     "changesPercentage": 0.373679935012184,
     "currency": "EUR",
-    "updated": "2026-12-21T16:45:30+00:00"
+    "updated": "2026-12-21T16:46:46+00:00"
   },
   "IE00B4ND3602": {
     "symbol": "PPFB.SG",
@@ -19,7 +19,7 @@
     "change": -0.5,
     "changesPercentage": -0.755172934602024,
     "currency": "EUR",
-    "updated": "2026-12-21T16:45:30+00:00"
+    "updated": "2026-12-21T16:46:46+00:00"
   },
   "US90353T1007": {
     "symbol": "UBER",
@@ -30,7 +30,7 @@
     "change": 0.46999999999999886,
     "changesPercentage": 0.7855590840715342,
     "currency": "EUR",
-    "updated": "2026-12-21T16:45:30+00:00"
+    "updated": "2026-12-21T16:46:46+00:00"
   },
   "IE00B8HGT870": {
     "symbol": "3GOL.L",
@@ -41,18 +41,18 @@
     "change": -1.1299999999999955,
     "changesPercentage": -1.395233979503637,
     "currency": "EUR",
-    "updated": "2026-12-21T16:45:30+00:00"
+    "updated": "2026-12-21T16:46:46+00:00"
   },
   "DK0062498333": {
     "symbol": "NOV.DE",
     "companyName": "Novo Nordisk A/S",
-    "price": 35.95,
-    "originalPrice": 35.95,
+    "price": 35.955,
+    "originalPrice": 35.955,
     "originalCurrency": "EUR",
-    "change": -0.36999999999999744,
-    "changesPercentage": -1.0187224669603454,
+    "change": -0.365000000000002,
+    "changesPercentage": -1.0049559471365694,
     "currency": "EUR",
-    "updated": "2026-12-21T16:45:30+00:00"
+    "updated": "2026-12-21T16:46:46+00:00"
   },
   "IE00B4NCWG09": {
     "symbol": "ISLN.L",
@@ -63,18 +63,18 @@
     "change": -0.4799999999999969,
     "changesPercentage": -1.1830673485735335,
     "currency": "EUR",
-    "updated": "2026-12-21T16:45:30+00:00"
+    "updated": "2026-12-21T16:46:46+00:00"
   },
   "NL0009434992": {
     "symbol": "LYB",
     "companyName": "LyondellBasell Industries",
-    "price": 43.88374918231941,
-    "originalPrice": 46.96,
+    "price": 43.930473787496496,
+    "originalPrice": 47.01,
     "originalCurrency": "USD",
-    "change": -0.030000000000001137,
-    "changesPercentage": -0.06384337092998753,
+    "change": 0.01999999999999602,
+    "changesPercentage": 0.042562247286648265,
     "currency": "EUR",
-    "updated": "2026-12-21T16:45:30+00:00"
+    "updated": "2026-12-21T16:46:46+00:00"
   },
   "ES0157261019": {
     "symbol": "ROVI.MC",
@@ -85,7 +85,7 @@
     "change": 1.0499999999999972,
     "changesPercentage": 1.5753938484621113,
     "currency": "EUR",
-    "updated": "2026-12-21T16:45:30+00:00"
+    "updated": "2026-12-21T16:46:46+00:00"
   },
   "KYG017191142": {
     "symbol": "2RR.F",
@@ -96,17 +96,17 @@
     "change": 0.14000000000000057,
     "changesPercentage": 1.4344262295082026,
     "currency": "EUR",
-    "updated": "2026-12-21T16:45:30+00:00"
+    "updated": "2026-12-21T16:46:46+00:00"
   },
   "US5951121038": {
     "symbol": "MU",
     "companyName": "Micron Technology",
-    "price": 743.6987197458182,
-    "originalPrice": 795.832,
+    "price": 744.1173722082049,
+    "originalPrice": 796.28,
     "originalCurrency": "USD",
-    "change": -10.538000000000011,
-    "changesPercentage": -1.3068442526383683,
+    "change": -10.090000000000032,
+    "changesPercentage": -1.251286630206981,
     "currency": "EUR",
-    "updated": "2026-12-21T16:45:30+00:00"
+    "updated": "2026-12-21T16:46:46+00:00"
   }
 }
